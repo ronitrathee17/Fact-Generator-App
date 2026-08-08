@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat Fact Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <button class="theme-btn" onclick="toggleTheme()" id="themeBtn">🌙</button>
+
+        <!-- Cat Mascot -->
+        <div class="mascot">
+            <img src="cat logo.png" alt="Cat Mascot">
+        </div>
+
+        <h1>Cat Fact Generator</h1>
+        <p class="subtitle">Discover something interesting about cats!</p>
+
+        <div class="fact-box">
+            <span class="quote">❝</span>
+            <p id="fact">Click the button below to discover a cat fact!</p>
+            <span class="quote quote2">❞</span>
+        </div>
+
+        <div class="buttons">
+            <button onclick="speakFact()">🔊 Read</button>
+            <button onclick="copyFact()">📋 Copy</button>
+            <button onclick="saveFact()">❤️ Save</button>
+        </div>
+
+        <button class="generate-btn" onclick="getFact()">
+            ✨ Generate New Fact
+        </button>
+
+        <p class="counter">
+            Facts Generated: <span id="counter">0</span>
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

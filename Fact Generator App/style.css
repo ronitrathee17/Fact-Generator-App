@@ -1,0 +1,223 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #6c4df6, #b44cff, #ff5da2, #4d9fff);
+    background-size: 300% 300%;
+    animation: bgMove 10s infinite alternate;
+}
+
+@keyframes bgMove {
+    0% {
+        background-position: left;
+    }
+
+    100% {
+        background-position: right;
+    }
+}
+
+.container {
+    width: 450px;
+    padding: 20px 35px 30px;
+    text-align: center;
+    position: relative;
+    border-radius: 30px;
+    background: rgba(255,255,255,0.18);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,0.35);
+    box-shadow: 0 25px 60px rgba(30,10,80,0.3);
+}
+
+.theme-btn {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.25);
+    font-size: 19px;
+    cursor: pointer;
+}
+
+/* Cat Mascot */
+
+.mascot {
+    width: 300px;
+    height: 260px;
+    margin: -10px auto -5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: float 3s ease-in-out infinite;
+}
+
+.mascot img {
+    width: 290px;
+    height: 255px;
+    object-fit: contain;
+    filter: drop-shadow(0 18px 25px rgba(50,20,100,0.35));
+}
+
+@keyframes float {
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+h1 {
+    color: white;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.subtitle {
+    color: rgba(255,255,255,0.85);
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.fact-box {
+    position: relative;
+    min-height: 145px;
+    margin: 25px 0 20px;
+    padding: 30px 25px;
+    border-radius: 22px;
+    background: rgba(255,255,255,0.95);
+    border: 2px solid rgba(255,255,255,0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 15px 35px rgba(50,20,100,0.15);
+}
+
+.fact-box p {
+    color: #24104f;
+    font-size: 14px;
+    line-height: 1.7;
+    font-weight: 500;
+}
+
+.quote {
+    position: absolute;
+    top: 5px;
+    left: 15px;
+    font-size: 35px;
+    color: #7c3aed;
+}
+
+.quote2 {
+    top: auto;
+    left: auto;
+    right: 15px;
+    bottom: -8px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.buttons button {
+    border: 1px solid rgba(255,255,255,0.4);
+    padding: 10px 14px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.18);
+    color: white;
+    font-family: 'Poppins';
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.buttons button:hover {
+    background: white;
+    color: #7c3aed;
+    transform: translateY(-3px);
+}
+
+.generate-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 15px;
+    background: linear-gradient(90deg, #ff3f81, #ff8b38);
+    color: white;
+    font-family: 'Poppins';
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(255,70,130,0.4);
+    transition: 0.3s;
+}
+
+.generate-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(255,70,130,0.5);
+}
+
+.counter {
+    color: rgba(255,255,255,0.9);
+    font-size: 12px;
+    margin-top: 16px;
+}
+
+.counter span {
+    font-weight: 700;
+}
+
+/* Dark Mode */
+
+body.dark {
+    background: linear-gradient(135deg, #101027, #24204a, #351b48);
+}
+
+body.dark .container {
+    background: rgba(0,0,0,0.25);
+}
+
+body.dark .fact-box {
+    background: rgba(30,30,45,0.95);
+}
+
+body.dark .fact-box p {
+    color: white;
+}
+
+@media (max-width: 500px) {
+    .container {
+        width: 100%;
+        padding: 20px 18px 28px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .mascot {
+        width: 250px;
+        height: 220px;
+    }
+
+    .mascot img {
+        width: 240px;
+        height: 215px;
+    }
+
+    .buttons button {
+        padding: 9px 10px;
+    }
+}
